@@ -6,16 +6,18 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "cypress:run": "cypress run"
   },
   "dependencies": {
+    "next": "15.5.9",
     "react": "19.1.0",
-    "react-dom": "19.1.0",
-    "next": "15.5.9"
+    "react-dom": "19.1.0"
   },
   "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "cypress": "^15.13.0",
     "eslint": "^9",
-    "eslint-config-next": "15.5.9",
-    "@eslint/eslintrc": "^3"
+    "eslint-config-next": "15.5.9"
   }
 }
